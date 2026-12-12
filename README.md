@@ -1,6 +1,5 @@
 # SHELLY-Pro-3EM-NetMeter-Saldierender-Energiez-hler-Home-Assistant
 Phasensaldierender Energiezähler für Shelly Pro 3EM mit Home Assistant Auto-Discovery | Phase-netted energy meter script for Shelly Pro 3EM with HA MQTT Discovery &amp; App widgets.
-# NetMeter Pro 3EM – Saldierender Energiezähler & Home Assistant Auto-Discovery
 
 Dieses Skript berechnet **phasensaldierende Energiezähler (kWh)** direkt auf einem **Shelly Pro 3EM** (einschließlich *Shelly Pro 3EM-3CT63* und *Pro 3EM-400* auf der Gen2/Gen3 Scripting Engine). Es stellt sowohl **Gesamtzähler** als auch **Tageszähler** (mit automatischem Reset um Mitternacht) für Netzbezug und Netzeinspeisung bereit.
 
